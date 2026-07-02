@@ -2,6 +2,12 @@ import { useState } from 'react'
 
 const builds = [
   {
+    name: 'Healthcare Lead-Gen & Outreach Pipeline',
+    url: 'https://app-production-18c6.up.railway.app',
+    description:
+      "A complete lead-generation research pipeline built for the healthcare industry, spanning the US and Australia — designed as the proof-of-concept for a larger production system. Rather than a static list bought off a vendor, this tool actively searches live business directories in real time for clinics and staffing agencies matching a target profile, then hands each one to an AI model that writes a genuinely personalized opening line for a cold email — not a mail-merge template with fields swapped in, an actual sentence composed fresh for that specific business, its size, and its niche. Behind the scenes, the system pulls from multiple search queries in parallel and carefully interleaves the results so no single market — US or Australia — crowds out the other, quietly removes duplicate entries, and automatically retries when an AI service is temporarily overloaded rather than simply failing. Once a batch is ready, one click pushes the entire set into a live spreadsheet for review. It's also built to grow: several fields are currently populated with realistic placeholder data, deliberately shaped to match exactly what a real data-enrichment service would return, so wiring in a live provider later is a small swap, not a rebuild.",
+  },
+  {
     name: 'Local Visibility Audit',
     url: 'https://local-visibility-audit-production-fee3.up.railway.app',
     description:
